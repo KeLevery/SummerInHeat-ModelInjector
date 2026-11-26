@@ -1,0 +1,1896 @@
+{
+  "Models": {
+    "Hikari": {
+      "BlinkL": [
+        {
+          "Mesh": "Hikari.Face.P0",
+          "Shape": "MI_07_EYE_Close_L",
+          "Index": 7,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P1",
+          "Shape": "MI_07_EYE_Close_L",
+          "Index": 7,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P2",
+          "Shape": "MI_07_EYE_Close_L",
+          "Index": 7,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P3",
+          "Shape": "MI_07_EYE_Close_L",
+          "Index": 7,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P4",
+          "Shape": "MI_07_EYE_Close_L",
+          "Index": 7,
+          "Count": 73,
+          "Scale": 1
+        }
+      ],
+      "BlinkR": [
+        {
+          "Mesh": "Hikari.Face.P0",
+          "Shape": "MI_06_EYE_Close_R",
+          "Index": 6,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P1",
+          "Shape": "MI_06_EYE_Close_R",
+          "Index": 6,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P2",
+          "Shape": "MI_06_EYE_Close_R",
+          "Index": 6,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P3",
+          "Shape": "MI_06_EYE_Close_R",
+          "Index": 6,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P4",
+          "Shape": "MI_06_EYE_Close_R",
+          "Index": 6,
+          "Count": 73,
+          "Scale": 1
+        }
+      ],
+      "Squint": [
+        {
+          "Mesh": "Hikari.Face.P0",
+          "Shape": "MI_31_じと目",
+          "Index": 31,
+          "Count": 73,
+          "Scale": 0.7
+        },
+        {
+          "Mesh": "Hikari.Face.P1",
+          "Shape": "MI_31_じと目",
+          "Index": 31,
+          "Count": 73,
+          "Scale": 0.7
+        },
+        {
+          "Mesh": "Hikari.Face.P2",
+          "Shape": "MI_31_じと目",
+          "Index": 31,
+          "Count": 73,
+          "Scale": 0.7
+        },
+        {
+          "Mesh": "Hikari.Face.P3",
+          "Shape": "MI_31_じと目",
+          "Index": 31,
+          "Count": 73,
+          "Scale": 0.7
+        },
+        {
+          "Mesh": "Hikari.Face.P4",
+          "Shape": "MI_31_じと目",
+          "Index": 31,
+          "Count": 73,
+          "Scale": 0.7
+        }
+      ],
+      "AngryEye": [
+        {
+          "Mesh": "Hikari.Face.P0",
+          "Shape": "MI_00_ALL_Angry",
+          "Index": 0,
+          "Count": 73,
+          "Scale": 0.35
+        },
+        {
+          "Mesh": "Hikari.Face.P1",
+          "Shape": "MI_00_ALL_Angry",
+          "Index": 0,
+          "Count": 73,
+          "Scale": 0.35
+        },
+        {
+          "Mesh": "Hikari.Face.P2",
+          "Shape": "MI_00_ALL_Angry",
+          "Index": 0,
+          "Count": 73,
+          "Scale": 0.35
+        },
+        {
+          "Mesh": "Hikari.Face.P3",
+          "Shape": "MI_00_ALL_Angry",
+          "Index": 0,
+          "Count": 73,
+          "Scale": 0.35
+        },
+        {
+          "Mesh": "Hikari.Face.P4",
+          "Shape": "MI_00_ALL_Angry",
+          "Index": 0,
+          "Count": 73,
+          "Scale": 0.35
+        }
+      ],
+      "SadEye": [
+        {
+          "Mesh": "Hikari.Face.P0",
+          "Shape": "MI_03_ALL_Sorrow",
+          "Index": 3,
+          "Count": 73,
+          "Scale": 0.3
+        },
+        {
+          "Mesh": "Hikari.Face.P1",
+          "Shape": "MI_03_ALL_Sorrow",
+          "Index": 3,
+          "Count": 73,
+          "Scale": 0.3
+        },
+        {
+          "Mesh": "Hikari.Face.P2",
+          "Shape": "MI_03_ALL_Sorrow",
+          "Index": 3,
+          "Count": 73,
+          "Scale": 0.3
+        },
+        {
+          "Mesh": "Hikari.Face.P3",
+          "Shape": "MI_03_ALL_Sorrow",
+          "Index": 3,
+          "Count": 73,
+          "Scale": 0.3
+        },
+        {
+          "Mesh": "Hikari.Face.P4",
+          "Shape": "MI_03_ALL_Sorrow",
+          "Index": 3,
+          "Count": 73,
+          "Scale": 0.3
+        }
+      ],
+      "WideEye": [
+        {
+          "Mesh": "Hikari.Face.P0",
+          "Shape": "MI_33_びっくり",
+          "Index": 33,
+          "Count": 73,
+          "Scale": 0.65
+        },
+        {
+          "Mesh": "Hikari.Face.P1",
+          "Shape": "MI_33_びっくり",
+          "Index": 33,
+          "Count": 73,
+          "Scale": 0.65
+        },
+        {
+          "Mesh": "Hikari.Face.P2",
+          "Shape": "MI_33_びっくり",
+          "Index": 33,
+          "Count": 73,
+          "Scale": 0.65
+        },
+        {
+          "Mesh": "Hikari.Face.P3",
+          "Shape": "MI_33_びっくり",
+          "Index": 33,
+          "Count": 73,
+          "Scale": 0.65
+        },
+        {
+          "Mesh": "Hikari.Face.P4",
+          "Shape": "MI_33_びっくり",
+          "Index": 33,
+          "Count": 73,
+          "Scale": 0.65
+        }
+      ],
+      "BrowAngryL": [
+        {
+          "Mesh": "Hikari.Face.P0",
+          "Shape": "MI_00_ALL_Angry",
+          "Index": 0,
+          "Count": 73,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Hikari.Face.P1",
+          "Shape": "MI_00_ALL_Angry",
+          "Index": 0,
+          "Count": 73,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Hikari.Face.P2",
+          "Shape": "MI_00_ALL_Angry",
+          "Index": 0,
+          "Count": 73,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Hikari.Face.P3",
+          "Shape": "MI_00_ALL_Angry",
+          "Index": 0,
+          "Count": 73,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Hikari.Face.P4",
+          "Shape": "MI_00_ALL_Angry",
+          "Index": 0,
+          "Count": 73,
+          "Scale": 0.5
+        }
+      ],
+      "BrowAngryR": [
+        {
+          "Mesh": "Hikari.Face.P0",
+          "Shape": "MI_00_ALL_Angry",
+          "Index": 0,
+          "Count": 73,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Hikari.Face.P1",
+          "Shape": "MI_00_ALL_Angry",
+          "Index": 0,
+          "Count": 73,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Hikari.Face.P2",
+          "Shape": "MI_00_ALL_Angry",
+          "Index": 0,
+          "Count": 73,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Hikari.Face.P3",
+          "Shape": "MI_00_ALL_Angry",
+          "Index": 0,
+          "Count": 73,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Hikari.Face.P4",
+          "Shape": "MI_00_ALL_Angry",
+          "Index": 0,
+          "Count": 73,
+          "Scale": 0.5
+        }
+      ],
+      "BrowSadL": [
+        {
+          "Mesh": "Hikari.Face.P0",
+          "Shape": "MI_03_ALL_Sorrow",
+          "Index": 3,
+          "Count": 73,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Hikari.Face.P1",
+          "Shape": "MI_03_ALL_Sorrow",
+          "Index": 3,
+          "Count": 73,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Hikari.Face.P2",
+          "Shape": "MI_03_ALL_Sorrow",
+          "Index": 3,
+          "Count": 73,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Hikari.Face.P3",
+          "Shape": "MI_03_ALL_Sorrow",
+          "Index": 3,
+          "Count": 73,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Hikari.Face.P4",
+          "Shape": "MI_03_ALL_Sorrow",
+          "Index": 3,
+          "Count": 73,
+          "Scale": 0.5
+        }
+      ],
+      "BrowSadR": [
+        {
+          "Mesh": "Hikari.Face.P0",
+          "Shape": "MI_03_ALL_Sorrow",
+          "Index": 3,
+          "Count": 73,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Hikari.Face.P1",
+          "Shape": "MI_03_ALL_Sorrow",
+          "Index": 3,
+          "Count": 73,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Hikari.Face.P2",
+          "Shape": "MI_03_ALL_Sorrow",
+          "Index": 3,
+          "Count": 73,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Hikari.Face.P3",
+          "Shape": "MI_03_ALL_Sorrow",
+          "Index": 3,
+          "Count": 73,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Hikari.Face.P4",
+          "Shape": "MI_03_ALL_Sorrow",
+          "Index": 3,
+          "Count": 73,
+          "Scale": 0.5
+        }
+      ],
+      "BrowUpL": [
+        {
+          "Mesh": "Hikari.Face.P0",
+          "Shape": "MI_04_ALL_Surprised",
+          "Index": 4,
+          "Count": 73,
+          "Scale": 0.25
+        },
+        {
+          "Mesh": "Hikari.Face.P1",
+          "Shape": "MI_04_ALL_Surprised",
+          "Index": 4,
+          "Count": 73,
+          "Scale": 0.25
+        },
+        {
+          "Mesh": "Hikari.Face.P2",
+          "Shape": "MI_04_ALL_Surprised",
+          "Index": 4,
+          "Count": 73,
+          "Scale": 0.25
+        },
+        {
+          "Mesh": "Hikari.Face.P3",
+          "Shape": "MI_04_ALL_Surprised",
+          "Index": 4,
+          "Count": 73,
+          "Scale": 0.25
+        },
+        {
+          "Mesh": "Hikari.Face.P4",
+          "Shape": "MI_04_ALL_Surprised",
+          "Index": 4,
+          "Count": 73,
+          "Scale": 0.25
+        }
+      ],
+      "BrowUpR": [
+        {
+          "Mesh": "Hikari.Face.P0",
+          "Shape": "MI_04_ALL_Surprised",
+          "Index": 4,
+          "Count": 73,
+          "Scale": 0.25
+        },
+        {
+          "Mesh": "Hikari.Face.P1",
+          "Shape": "MI_04_ALL_Surprised",
+          "Index": 4,
+          "Count": 73,
+          "Scale": 0.25
+        },
+        {
+          "Mesh": "Hikari.Face.P2",
+          "Shape": "MI_04_ALL_Surprised",
+          "Index": 4,
+          "Count": 73,
+          "Scale": 0.25
+        },
+        {
+          "Mesh": "Hikari.Face.P3",
+          "Shape": "MI_04_ALL_Surprised",
+          "Index": 4,
+          "Count": 73,
+          "Scale": 0.25
+        },
+        {
+          "Mesh": "Hikari.Face.P4",
+          "Shape": "MI_04_ALL_Surprised",
+          "Index": 4,
+          "Count": 73,
+          "Scale": 0.25
+        }
+      ],
+      "Smile": [
+        {
+          "Mesh": "Hikari.Face.P0",
+          "Shape": "MI_58_口角上げ",
+          "Index": 58,
+          "Count": 73,
+          "Scale": 0.75
+        },
+        {
+          "Mesh": "Hikari.Face.P1",
+          "Shape": "MI_58_口角上げ",
+          "Index": 58,
+          "Count": 73,
+          "Scale": 0.75
+        },
+        {
+          "Mesh": "Hikari.Face.P2",
+          "Shape": "MI_58_口角上げ",
+          "Index": 58,
+          "Count": 73,
+          "Scale": 0.75
+        },
+        {
+          "Mesh": "Hikari.Face.P3",
+          "Shape": "MI_58_口角上げ",
+          "Index": 58,
+          "Count": 73,
+          "Scale": 0.75
+        },
+        {
+          "Mesh": "Hikari.Face.P4",
+          "Shape": "MI_58_口角上げ",
+          "Index": 58,
+          "Count": 73,
+          "Scale": 0.75
+        }
+      ],
+      "Frown": [
+        {
+          "Mesh": "Hikari.Face.P0",
+          "Shape": "MI_59_口角下げ",
+          "Index": 59,
+          "Count": 73,
+          "Scale": 0.65
+        },
+        {
+          "Mesh": "Hikari.Face.P1",
+          "Shape": "MI_59_口角下げ",
+          "Index": 59,
+          "Count": 73,
+          "Scale": 0.65
+        },
+        {
+          "Mesh": "Hikari.Face.P2",
+          "Shape": "MI_59_口角下げ",
+          "Index": 59,
+          "Count": 73,
+          "Scale": 0.65
+        },
+        {
+          "Mesh": "Hikari.Face.P3",
+          "Shape": "MI_59_口角下げ",
+          "Index": 59,
+          "Count": 73,
+          "Scale": 0.65
+        },
+        {
+          "Mesh": "Hikari.Face.P4",
+          "Shape": "MI_59_口角下げ",
+          "Index": 59,
+          "Count": 73,
+          "Scale": 0.65
+        }
+      ],
+      "A": [
+        {
+          "Mesh": "Hikari.Face.P0",
+          "Shape": "MI_09_A",
+          "Index": 9,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P1",
+          "Shape": "MI_09_A",
+          "Index": 9,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P2",
+          "Shape": "MI_09_A",
+          "Index": 9,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P3",
+          "Shape": "MI_09_A",
+          "Index": 9,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P4",
+          "Shape": "MI_09_A",
+          "Index": 9,
+          "Count": 73,
+          "Scale": 1
+        }
+      ],
+      "I": [
+        {
+          "Mesh": "Hikari.Face.P0",
+          "Shape": "MI_10_I",
+          "Index": 10,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P1",
+          "Shape": "MI_10_I",
+          "Index": 10,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P2",
+          "Shape": "MI_10_I",
+          "Index": 10,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P3",
+          "Shape": "MI_10_I",
+          "Index": 10,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P4",
+          "Shape": "MI_10_I",
+          "Index": 10,
+          "Count": 73,
+          "Scale": 1
+        }
+      ],
+      "U": [
+        {
+          "Mesh": "Hikari.Face.P0",
+          "Shape": "MI_11_U",
+          "Index": 11,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P1",
+          "Shape": "MI_11_U",
+          "Index": 11,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P2",
+          "Shape": "MI_11_U",
+          "Index": 11,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P3",
+          "Shape": "MI_11_U",
+          "Index": 11,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P4",
+          "Shape": "MI_11_U",
+          "Index": 11,
+          "Count": 73,
+          "Scale": 1
+        }
+      ],
+      "E": [
+        {
+          "Mesh": "Hikari.Face.P0",
+          "Shape": "MI_12_E",
+          "Index": 12,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P1",
+          "Shape": "MI_12_E",
+          "Index": 12,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P2",
+          "Shape": "MI_12_E",
+          "Index": 12,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P3",
+          "Shape": "MI_12_E",
+          "Index": 12,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P4",
+          "Shape": "MI_12_E",
+          "Index": 12,
+          "Count": 73,
+          "Scale": 1
+        }
+      ],
+      "O": [
+        {
+          "Mesh": "Hikari.Face.P0",
+          "Shape": "MI_13_O",
+          "Index": 13,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P1",
+          "Shape": "MI_13_O",
+          "Index": 13,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P2",
+          "Shape": "MI_13_O",
+          "Index": 13,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P3",
+          "Shape": "MI_13_O",
+          "Index": 13,
+          "Count": 73,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Hikari.Face.P4",
+          "Shape": "MI_13_O",
+          "Index": 13,
+          "Count": 73,
+          "Scale": 1
+        }
+      ]
+    },
+    "Mutsuki": {
+      "BlinkL": [
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_18_eyeBlinkLeft",
+          "Index": 18,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_18_eyeBlinkLeft",
+          "Index": 18,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_18_eyeBlinkLeft",
+          "Index": 18,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_18_eyeBlinkLeft",
+          "Index": 18,
+          "Count": 58,
+          "Scale": 1
+        }
+      ],
+      "BlinkR": [
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_19_eyeBlinkRight",
+          "Index": 19,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_19_eyeBlinkRight",
+          "Index": 19,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_19_eyeBlinkRight",
+          "Index": 19,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_19_eyeBlinkRight",
+          "Index": 19,
+          "Count": 58,
+          "Scale": 1
+        }
+      ],
+      "Squint": [
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_20_eyeSquintLeft",
+          "Index": 20,
+          "Count": 58,
+          "Scale": 0.7
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_20_eyeSquintLeft",
+          "Index": 20,
+          "Count": 58,
+          "Scale": 0.7
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_20_eyeSquintLeft",
+          "Index": 20,
+          "Count": 58,
+          "Scale": 0.7
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_20_eyeSquintLeft",
+          "Index": 20,
+          "Count": 58,
+          "Scale": 0.7
+        },
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_21_eyeSquintRight",
+          "Index": 21,
+          "Count": 58,
+          "Scale": 0.7
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_21_eyeSquintRight",
+          "Index": 21,
+          "Count": 58,
+          "Scale": 0.7
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_21_eyeSquintRight",
+          "Index": 21,
+          "Count": 58,
+          "Scale": 0.7
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_21_eyeSquintRight",
+          "Index": 21,
+          "Count": 58,
+          "Scale": 0.7
+        }
+      ],
+      "AngryEye": [
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_20_eyeSquintLeft",
+          "Index": 20,
+          "Count": 58,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_20_eyeSquintLeft",
+          "Index": 20,
+          "Count": 58,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_20_eyeSquintLeft",
+          "Index": 20,
+          "Count": 58,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_20_eyeSquintLeft",
+          "Index": 20,
+          "Count": 58,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_21_eyeSquintRight",
+          "Index": 21,
+          "Count": 58,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_21_eyeSquintRight",
+          "Index": 21,
+          "Count": 58,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_21_eyeSquintRight",
+          "Index": 21,
+          "Count": 58,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_21_eyeSquintRight",
+          "Index": 21,
+          "Count": 58,
+          "Scale": 0.5
+        }
+      ],
+      "SadEye": [
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_20_eyeSquintLeft",
+          "Index": 20,
+          "Count": 58,
+          "Scale": 0.2
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_20_eyeSquintLeft",
+          "Index": 20,
+          "Count": 58,
+          "Scale": 0.2
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_20_eyeSquintLeft",
+          "Index": 20,
+          "Count": 58,
+          "Scale": 0.2
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_20_eyeSquintLeft",
+          "Index": 20,
+          "Count": 58,
+          "Scale": 0.2
+        },
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_21_eyeSquintRight",
+          "Index": 21,
+          "Count": 58,
+          "Scale": 0.2
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_21_eyeSquintRight",
+          "Index": 21,
+          "Count": 58,
+          "Scale": 0.2
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_21_eyeSquintRight",
+          "Index": 21,
+          "Count": 58,
+          "Scale": 0.2
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_21_eyeSquintRight",
+          "Index": 21,
+          "Count": 58,
+          "Scale": 0.2
+        }
+      ],
+      "WideEye": [
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_22_eyeWideLeft",
+          "Index": 22,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_22_eyeWideLeft",
+          "Index": 22,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_22_eyeWideLeft",
+          "Index": 22,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_22_eyeWideLeft",
+          "Index": 22,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_23_eyeWideRight",
+          "Index": 23,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_23_eyeWideRight",
+          "Index": 23,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_23_eyeWideRight",
+          "Index": 23,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_23_eyeWideRight",
+          "Index": 23,
+          "Count": 58,
+          "Scale": 1
+        }
+      ],
+      "BrowAngryL": [
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_06_browDownLeft",
+          "Index": 6,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_06_browDownLeft",
+          "Index": 6,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_06_browDownLeft",
+          "Index": 6,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_06_browDownLeft",
+          "Index": 6,
+          "Count": 58,
+          "Scale": 1
+        }
+      ],
+      "BrowAngryR": [
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_07_browDownRight",
+          "Index": 7,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_07_browDownRight",
+          "Index": 7,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_07_browDownRight",
+          "Index": 7,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_07_browDownRight",
+          "Index": 7,
+          "Count": 58,
+          "Scale": 1
+        }
+      ],
+      "BrowSadL": [
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_05_browInnerUp",
+          "Index": 5,
+          "Count": 58,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_05_browInnerUp",
+          "Index": 5,
+          "Count": 58,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_05_browInnerUp",
+          "Index": 5,
+          "Count": 58,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_05_browInnerUp",
+          "Index": 5,
+          "Count": 58,
+          "Scale": 0.5
+        }
+      ],
+      "BrowSadR": [
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_05_browInnerUp",
+          "Index": 5,
+          "Count": 58,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_05_browInnerUp",
+          "Index": 5,
+          "Count": 58,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_05_browInnerUp",
+          "Index": 5,
+          "Count": 58,
+          "Scale": 0.5
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_05_browInnerUp",
+          "Index": 5,
+          "Count": 58,
+          "Scale": 0.5
+        }
+      ],
+      "BrowUpL": [
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_08_browOuterUpLeft",
+          "Index": 8,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_08_browOuterUpLeft",
+          "Index": 8,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_08_browOuterUpLeft",
+          "Index": 8,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_08_browOuterUpLeft",
+          "Index": 8,
+          "Count": 58,
+          "Scale": 1
+        }
+      ],
+      "BrowUpR": [
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_09_browOuterUpRight",
+          "Index": 9,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_09_browOuterUpRight",
+          "Index": 9,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_09_browOuterUpRight",
+          "Index": 9,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_09_browOuterUpRight",
+          "Index": 9,
+          "Count": 58,
+          "Scale": 1
+        }
+      ],
+      "Smile": [
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_42_mouthSmileLeft",
+          "Index": 42,
+          "Count": 58,
+          "Scale": 0.8
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_42_mouthSmileLeft",
+          "Index": 42,
+          "Count": 58,
+          "Scale": 0.8
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_42_mouthSmileLeft",
+          "Index": 42,
+          "Count": 58,
+          "Scale": 0.8
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_42_mouthSmileLeft",
+          "Index": 42,
+          "Count": 58,
+          "Scale": 0.8
+        },
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_43_mouthSmileRight",
+          "Index": 43,
+          "Count": 58,
+          "Scale": 0.8
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_43_mouthSmileRight",
+          "Index": 43,
+          "Count": 58,
+          "Scale": 0.8
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_43_mouthSmileRight",
+          "Index": 43,
+          "Count": 58,
+          "Scale": 0.8
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_43_mouthSmileRight",
+          "Index": 43,
+          "Count": 58,
+          "Scale": 0.8
+        }
+      ],
+      "Frown": [
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_44_mouthFrownLeft",
+          "Index": 44,
+          "Count": 58,
+          "Scale": 0.8
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_44_mouthFrownLeft",
+          "Index": 44,
+          "Count": 58,
+          "Scale": 0.8
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_44_mouthFrownLeft",
+          "Index": 44,
+          "Count": 58,
+          "Scale": 0.8
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_44_mouthFrownLeft",
+          "Index": 44,
+          "Count": 58,
+          "Scale": 0.8
+        },
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_45_mouthFrownRight",
+          "Index": 45,
+          "Count": 58,
+          "Scale": 0.8
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_45_mouthFrownRight",
+          "Index": 45,
+          "Count": 58,
+          "Scale": 0.8
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_45_mouthFrownRight",
+          "Index": 45,
+          "Count": 58,
+          "Scale": 0.8
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_45_mouthFrownRight",
+          "Index": 45,
+          "Count": 58,
+          "Scale": 0.8
+        }
+      ],
+      "A": [
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_00_a",
+          "Index": 0,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_00_a",
+          "Index": 0,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_00_a",
+          "Index": 0,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_00_a",
+          "Index": 0,
+          "Count": 58,
+          "Scale": 1
+        }
+      ],
+      "I": [
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_01_i",
+          "Index": 1,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_01_i",
+          "Index": 1,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_01_i",
+          "Index": 1,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_01_i",
+          "Index": 1,
+          "Count": 58,
+          "Scale": 1
+        }
+      ],
+      "U": [
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_02_u",
+          "Index": 2,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_02_u",
+          "Index": 2,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_02_u",
+          "Index": 2,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_02_u",
+          "Index": 2,
+          "Count": 58,
+          "Scale": 1
+        }
+      ],
+      "E": [
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_03_e",
+          "Index": 3,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_03_e",
+          "Index": 3,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_03_e",
+          "Index": 3,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_03_e",
+          "Index": 3,
+          "Count": 58,
+          "Scale": 1
+        }
+      ],
+      "O": [
+        {
+          "Mesh": "Mutsuki.Face.P0",
+          "Shape": "MI_04_o",
+          "Index": 4,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P1",
+          "Shape": "MI_04_o",
+          "Index": 4,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P2",
+          "Shape": "MI_04_o",
+          "Index": 4,
+          "Count": 58,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Mutsuki.Face.P3",
+          "Shape": "MI_04_o",
+          "Index": 4,
+          "Count": 58,
+          "Scale": 1
+        }
+      ]
+    },
+    "Kafka": {
+      "BlinkL": [
+        {
+          "Mesh": "Kafka_Face",
+          "Shape": "Fac_Eye_L_Wink",
+          "Index": -1,
+          "Count": 32,
+          "Scale": 1
+        }
+      ],
+      "BlinkR": [
+        {
+          "Mesh": "Kafka_Face",
+          "Shape": "Fac_Eye_R_Wink",
+          "Index": -1,
+          "Count": 32,
+          "Scale": 1
+        }
+      ],
+      "Squint": [
+        {
+          "Mesh": "Kafka_Face",
+          "Shape": "Fac_Eye_HalfClose",
+          "Index": -1,
+          "Count": 32,
+          "Scale": 0.75
+        }
+      ],
+      "AngryEye": [
+        {
+          "Mesh": "Kafka_Face",
+          "Shape": "Fac_Eye_Angry",
+          "Index": -1,
+          "Count": 32,
+          "Scale": 1
+        }
+      ],
+      "SadEye": [
+        {
+          "Mesh": "Kafka_Face",
+          "Shape": "Fac_Eye_Sad",
+          "Index": -1,
+          "Count": 32,
+          "Scale": 1
+        }
+      ],
+      "WideEye": [
+        {
+          "Mesh": "Kafka_Face",
+          "Shape": "Fac_Eye_L_Open",
+          "Index": -1,
+          "Count": 32,
+          "Scale": 1
+        },
+        {
+          "Mesh": "Kafka_Face",
+          "Shape": "Fac_Eye_R_Open",
+          "Index": -1,
+          "Count": 32,
+          "Scale": 1
+        }
+      ],
+      "Smile": [
+        {
+          "Mesh": "Kafka_Face",
+          "Shape": "Fac_Mth_L_Up",
+          "Index": -1,
+          "Count": 32,
+          "Scale": 0.8
+        },
+        {
+          "Mesh": "Kafka_Face",
+          "Shape": "Fac_Mth_R_Up",
+          "Index": -1,
+          "Count": 32,
+          "Scale": 0.8
+        }
+      ],
+      "Frown": [
+        {
+          "Mesh": "Kafka_Face",
+          "Shape": "Fac_Mth_Down",
+          "Index": -1,
+          "Count": 32,
+          "Scale": 0.7
+        }
+      ],
+      "A": [
+        {
+          "Mesh": "Kafka_Face",
+          "Shape": "Fac_Mth_AaTalk",
+          "Index": -1,
+          "Count": 32,
+          "Scale": 1
+        }
+      ],
+      "I": [
+        {
+          "Mesh": "Kafka_Face",
+          "Shape": "Fac_Mth_Ii",
+          "Index": -1,
+          "Count": 32,
+          "Scale": 1
+        }
+      ],
+      "U": [
+        {
+          "Mesh": "Kafka_Face",
+          "Shape": "Fac_Mth_Uu",
+          "Index": -1,
+          "Count": 32,
+          "Scale": 1
+        }
+      ],
+      "E": [
+        {
+          "Mesh": "Kafka_Face",
+          "Shape": "Fac_Mth_Ee",
+          "Index": -1,
+          "Count": 32,
+          "Scale": 1
+        }
+      ],
+      "O": [
+        {
+          "Mesh": "Kafka_Face",
+          "Shape": "Fac_Mth_UuOo",
+          "Index": -1,
+          "Count": 32,
+          "Scale": 1
+        }
+      ],
+      "BrowAngryL": [
+        {
+          "Mesh": "Kafka_Eyebrow",
+          "Shape": "Fac_Ebr_L_Angry",
+          "Index": -1,
+          "Count": 12,
+          "Scale": 1
+        }
+      ],
+      "BrowSadL": [
+        {
+          "Mesh": "Kafka_Eyebrow",
+          "Shape": "Fac_Ebr_L_Sad",
+          "Index": -1,
+          "Count": 12,
+          "Scale": 1
+        }
+      ],
+      "BrowUpL": [
+        {
+          "Mesh": "Kafka_Eyebrow",
+          "Shape": "Fac_Ebr_L_Up",
+          "Index": -1,
+          "Count": 12,
+          "Scale": 1
+        }
+      ],
+      "BrowAngryR": [
+        {
+          "Mesh": "Kafka_Eyebrow",
+          "Shape": "Fac_Ebr_R_Angry",
+          "Index": -1,
+          "Count": 12,
+          "Scale": 1
+        }
+      ],
+      "BrowSadR": [
+        {
+          "Mesh": "Kafka_Eyebrow",
+          "Shape": "Fac_Ebr_R_Sad",
+          "Index": -1,
+          "Count": 12,
+          "Scale": 1
+        }
+      ],
+      "BrowUpR": [
+        {
+          "Mesh": "Kafka_Eyebrow",
+          "Shape": "Fac_Ebr_R_Up",
+          "Index": -1,
+          "Count": 12,
+          "Scale": 1
+        }
+      ]
+    }
+  },
+  "Sources": [
+    {
+      "Part": "Face",
+      "Shape": "閉じ01",
+      "Control": "BlinkL",
+      "Scale": 1
+    },
+    {
+      "Part": "Face",
+      "Shape": "閉じ02",
+      "Control": "BlinkL",
+      "Scale": 1
+    },
+    {
+      "Part": "Face",
+      "Shape": "ウィンクAL",
+      "Control": "BlinkL",
+      "Scale": 1
+    },
+    {
+      "Part": "Face",
+      "Shape": "ウィンクBL",
+      "Control": "BlinkL",
+      "Scale": 1
+    },
+    {
+      "Part": "Brow",
+      "Shape": "CusウィンクL",
+      "Control": "BrowUpL",
+      "Scale": 0.4
+    },
+    {
+      "Part": "Brow",
+      "Shape": "Cus怒り",
+      "Control": "BrowAngryL",
+      "Scale": 1
+    },
+    {
+      "Part": "Brow",
+      "Shape": "Cus睨み",
+      "Control": "BrowAngryL",
+      "Scale": 1
+    },
+    {
+      "Part": "Brow",
+      "Shape": "睨み",
+      "Control": "BrowAngryL",
+      "Scale": 1
+    },
+    {
+      "Part": "Brow",
+      "Shape": "Cus困り",
+      "Control": "BrowSadL",
+      "Scale": 1
+    },
+    {
+      "Part": "Brow",
+      "Shape": "困り",
+      "Control": "BrowSadL",
+      "Scale": 1
+    },
+    {
+      "Part": "Brow",
+      "Shape": "ビク01",
+      "Control": "BrowUpL",
+      "Scale": 1
+    },
+    {
+      "Part": "Brow",
+      "Shape": "ビク02",
+      "Control": "BrowUpL",
+      "Scale": 1
+    },
+    {
+      "Part": "Brow",
+      "Shape": "Cusオホ",
+      "Control": "BrowUpL",
+      "Scale": 1
+    },
+    {
+      "Part": "Brow",
+      "Shape": "オホ",
+      "Control": "BrowUpL",
+      "Scale": 1
+    },
+    {
+      "Part": "Brow",
+      "Shape": "Cus不審L",
+      "Control": "BrowUpL",
+      "Scale": 0.6
+    },
+    {
+      "Part": "Face",
+      "Shape": "閉じ01",
+      "Control": "BlinkR",
+      "Scale": 1
+    },
+    {
+      "Part": "Face",
+      "Shape": "閉じ02",
+      "Control": "BlinkR",
+      "Scale": 1
+    },
+    {
+      "Part": "Face",
+      "Shape": "ウィンクAR",
+      "Control": "BlinkR",
+      "Scale": 1
+    },
+    {
+      "Part": "Face",
+      "Shape": "ウィンクBR",
+      "Control": "BlinkR",
+      "Scale": 1
+    },
+    {
+      "Part": "Brow",
+      "Shape": "CusウィンクR",
+      "Control": "BrowUpR",
+      "Scale": 0.4
+    },
+    {
+      "Part": "Brow",
+      "Shape": "Cus怒り",
+      "Control": "BrowAngryR",
+      "Scale": 1
+    },
+    {
+      "Part": "Brow",
+      "Shape": "Cus睨み",
+      "Control": "BrowAngryR",
+      "Scale": 1
+    },
+    {
+      "Part": "Brow",
+      "Shape": "睨み",
+      "Control": "BrowAngryR",
+      "Scale": 1
+    },
+    {
+      "Part": "Brow",
+      "Shape": "Cus困り",
+      "Control": "BrowSadR",
+      "Scale": 1
+    },
+    {
+      "Part": "Brow",
+      "Shape": "困り",
+      "Control": "BrowSadR",
+      "Scale": 1
+    },
+    {
+      "Part": "Brow",
+      "Shape": "ビク01",
+      "Control": "BrowUpR",
+      "Scale": 1
+    },
+    {
+      "Part": "Brow",
+      "Shape": "ビク02",
+      "Control": "BrowUpR",
+      "Scale": 1
+    },
+    {
+      "Part": "Brow",
+      "Shape": "Cusオホ",
+      "Control": "BrowUpR",
+      "Scale": 1
+    },
+    {
+      "Part": "Brow",
+      "Shape": "オホ",
+      "Control": "BrowUpR",
+      "Scale": 1
+    },
+    {
+      "Part": "Brow",
+      "Shape": "Cus不審R",
+      "Control": "BrowUpR",
+      "Scale": 0.6
+    },
+    {
+      "Part": "Face",
+      "Shape": "感じ01",
+      "Control": "Squint",
+      "Scale": 0.65
+    },
+    {
+      "Part": "Face",
+      "Shape": "感じ02",
+      "Control": "Squint",
+      "Scale": 0.65
+    },
+    {
+      "Part": "Face",
+      "Shape": "感じ03",
+      "Control": "Squint",
+      "Scale": 0.65
+    },
+    {
+      "Part": "Face",
+      "Shape": "ジト目",
+      "Control": "Squint",
+      "Scale": 0.65
+    },
+    {
+      "Part": "Face",
+      "Shape": "トロアヘ",
+      "Control": "Squint",
+      "Scale": 0.65
+    },
+    {
+      "Part": "Face",
+      "Shape": "アヘ01",
+      "Control": "Squint",
+      "Scale": 0.65
+    },
+    {
+      "Part": "Face",
+      "Shape": "アヘ02",
+      "Control": "Squint",
+      "Scale": 0.65
+    },
+    {
+      "Part": "Face",
+      "Shape": "アヘ03",
+      "Control": "Squint",
+      "Scale": 0.65
+    },
+    {
+      "Part": "Face",
+      "Shape": "睨み",
+      "Control": "AngryEye",
+      "Scale": 1
+    },
+    {
+      "Part": "Face",
+      "Shape": "困り",
+      "Control": "SadEye",
+      "Scale": 1
+    },
+    {
+      "Part": "Face",
+      "Shape": "オホ",
+      "Control": "WideEye",
+      "Scale": 1
+    },
+    {
+      "Part": "Brow",
+      "Shape": "Cus微笑",
+      "Control": "Smile",
+      "Scale": 0.35
+    }
+  ],
+  "NeutralMouth": [
+    0.0155215198174119,
+    0.041129856076149766,
+    -0.17169712869323697
+  ],
+  "Evidence": "FC Mesh channel names; Custom_MO01_01 local lip positions; Paku float 0..1; cross-model mappings are approximations."
+}

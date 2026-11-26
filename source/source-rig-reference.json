@@ -1,0 +1,1103 @@
+{
+  "SchemaVersion": 1,
+  "BundleRelativePath": "SummerInHeat_Data/Data/modeldata",
+  "BundleSha256": "24dbd369811ca76d4b676b95a1cfa60c14b54417e4e1cd115b102d2a19f4c840",
+  "AssetPath": "assets/data_assetbundle/model/chbase/dummybone.prefab",
+  "PoseRoot": "HS_kiten",
+  "Bones": [
+    {
+      "Model": "mixamorig:Hips",
+      "Game": "bip01 Pelvisxx",
+      "Path": "bip01/bip01 Pelvisxx",
+      "Position": [
+        3.680772631131646e-10,
+        3.791896574512066e-08,
+        -0.0272736344486475
+      ],
+      "Rotation": [
+        -0.7071067706493279,
+        4.76837159313348e-07,
+        0.7071067917220838,
+        1.4672880986618522e-06
+      ],
+      "Scale": [
+        1.0000000000000002,
+        1.0000000000000002,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:Spine",
+      "Game": "bip01 Spine",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine",
+      "Position": [
+        -1.3907558552682056e-07,
+        4.4063434061182994e-05,
+        0.07552947668947949
+      ],
+      "Rotation": [
+        -0.7071072052945344,
+        -0.00028253521882848354,
+        0.7071062445851087,
+        0.0002815371157606358
+      ],
+      "Scale": [
+        1.0000000000000002,
+        1.0000000000000002,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:Spine1",
+      "Game": "bip01 Spine1",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1",
+      "Position": [
+        -2.1493229234291084e-07,
+        4.336641319167838e-05,
+        0.1314291326020236
+      ],
+      "Rotation": [
+        -0.7071072052945344,
+        -0.0002825352188496888,
+        0.7071062445851086,
+        0.00028153711573933933
+      ],
+      "Scale": [
+        1.0000000000000002,
+        1.0000000000000002,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:Spine2",
+      "Game": "bip01 Spine2xx",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx",
+      "Position": [
+        -2.8955483521185306e-07,
+        0.0001700535378768376,
+        0.18655471495632353
+      ],
+      "Rotation": [
+        0.7071072816674502,
+        9.200908489548354e-07,
+        -0.7071062807046911,
+        3.550217827170951e-08
+      ],
+      "Scale": [
+        1.0000000000000002,
+        1.0000000000000002,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:Neck",
+      "Game": "bip01 Neck",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck",
+      "Position": [
+        -5.166246257680357e-07,
+        0.012519933373278712,
+        0.36038650619048285
+      ],
+      "Rotation": [
+        0.707107261727942,
+        9.158249296703502e-07,
+        -0.7071063006442324,
+        3.96738270423251e-08
+      ],
+      "Scale": [
+        1.0,
+        1.0000000000000002,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:Head",
+      "Game": "bip01 Head",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 Neck1/bip01 Head",
+      "Position": [
+        -6.052023528269571e-07,
+        0.012545810411695155,
+        0.42558379893784715
+      ],
+      "Rotation": [
+        -0.7059806326224318,
+        -0.039902144384760585,
+        0.7059795095642178,
+        0.039901094107747684
+      ],
+      "Scale": [
+        1.0,
+        1.0000000000000002,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftShoulder",
+      "Game": "bip01 L Clavicle",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 L Clavicle",
+      "Position": [
+        -0.025799602881110474,
+        -0.0001327557211910444,
+        0.3468828089693712
+      ],
+      "Rotation": [
+        -0.00039753352729444226,
+        7.109882100841958e-07,
+        6.759255248557589e-07,
+        0.9999999209830633
+      ],
+      "Scale": [
+        1.0000000000000002,
+        1.0000000000000004,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftArm",
+      "Game": "bip01 L UpperArm",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 L Clavicle/bip01 L UpperArm",
+      "Position": [
+        -0.09173959554722808,
+        -0.00013284482495752053,
+        0.346882902769915
+      ],
+      "Rotation": [
+        -0.001209894849108035,
+        -0.01620699614675636,
+        -0.003310120622799632,
+        0.9998624468054671
+      ],
+      "Scale": [
+        1.0000000000000002,
+        1.0000000000000004,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftForeArm",
+      "Game": "bip01 L Forearm",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 L Clavicle/bip01 L UpperArm/bip01 L Forearm",
+      "Position": [
+        -0.30163273908434485,
+        0.001249031726172693,
+        0.34007495704251745
+      ],
+      "Rotation": [
+        -0.001928750586375252,
+        -0.016137233664142103,
+        0.041115406747286566,
+        0.9990222184410364
+      ],
+      "Scale": [
+        1.0000000000000002,
+        1.0000000000000004,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftHand",
+      "Game": "bip01 L Hand",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 L Clavicle/bip01 L UpperArm/bip01 L Forearm/bip01 L Hand",
+      "Position": [
+        -0.49024713589100954,
+        -0.014318199596627888,
+        0.3339996141391441
+      ],
+      "Rotation": [
+        -0.7053292145478779,
+        -0.03344615784968019,
+        0.01440217159089693,
+        0.7079439462865931
+      ],
+      "Scale": [
+        1.0000000000000002,
+        0.9999999999999999,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:RightShoulder",
+      "Game": "bip01 R Clavicle",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 R Clavicle",
+      "Position": [
+        0.02579861073199545,
+        -0.00013280986353893243,
+        0.3468828791003979
+      ],
+      "Rotation": [
+        -6.74812507672775e-07,
+        0.9999999209811733,
+        -0.00039753352541426585,
+        2.0707037353067e-06
+      ],
+      "Scale": [
+        1.0000000000000004,
+        1.0000000000000004,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:RightArm",
+      "Game": "bip01 R UpperArm",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 R Clavicle/bip01 R UpperArm",
+      "Position": [
+        0.09173861829877565,
+        -0.00013272076070202678,
+        0.34688315214943805
+      ],
+      "Rotation": [
+        0.003311529400889047,
+        -0.9998624626825742,
+        0.0012099217703401683,
+        0.01620572678636317
+      ],
+      "Scale": [
+        1.0000000000000002,
+        1.0000000000000004,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:RightForeArm",
+      "Game": "bip01 R Forearm",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 R Clavicle/bip01 R UpperArm/bip01 R Forearm",
+      "Position": [
+        0.3016317143887647,
+        0.00124974771171978,
+        0.3400757024437076
+      ],
+      "Rotation": [
+        -0.04111400378722295,
+        -0.9990222967091076,
+        0.0019287210688743548,
+        0.016135966214730377
+      ],
+      "Scale": [
+        1.0000000000000004,
+        1.0000000000000004,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:RightHand",
+      "Game": "bip01 R Hand",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 R Clavicle/bip01 R UpperArm/bip01 R Forearm/bip01 R Hand",
+      "Position": [
+        0.49024608463398894,
+        -0.014316950045995414,
+        0.3340009543731093
+      ],
+      "Rotation": [
+        -0.014402069757437058,
+        -0.7079440089979023,
+        0.7053292433856962,
+        0.033444266110068545
+      ],
+      "Scale": [
+        1.0000000000000004,
+        1.0000000000000004,
+        1.0000000000000007
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftUpLeg",
+      "Game": "bip01 L Thigh",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 L Thigh",
+      "Position": [
+        -0.08674975412854297,
+        1.1928213238643999e-07,
+        -0.027273752909868137
+      ],
+      "Rotation": [
+        0.6964399211420108,
+        0.0033636684639081205,
+        0.7175940953905214,
+        0.004340073136879981
+      ],
+      "Scale": [
+        1.0,
+        1.0000000000000002,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftLeg",
+      "Game": "bip01 L Calf",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 L Thigh/bip01 L Calfxx/HS_Calf L00/bip01 L Calf",
+      "Position": [
+        -0.07608834231827151,
+        -0.00577087453807699,
+        -0.38367766261476166
+      ],
+      "Rotation": [
+        -0.6950228127912935,
+        0.04453199372575778,
+        -0.7161941570669874,
+        0.0450124495844784
+      ],
+      "Scale": [
+        1.0000000000000002,
+        1.0,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftFoot",
+      "Game": "bip01 L Foot",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 L Thigh/bip01 L Calfxx/bip01 L Foot",
+      "Position": [
+        -0.06538829830529175,
+        0.03955416556746916,
+        -0.7392906304948372
+      ],
+      "Rotation": [
+        -0.7071062170741493,
+        3.1543928846744507e-07,
+        -0.7071073452983524,
+        3.21309390634823e-07
+      ],
+      "Scale": [
+        1.0000000000000002,
+        1.0,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftToeBase",
+      "Game": "bip01 L Toe0",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 L Thigh/bip01 L Calfxx/bip01 L Foot/bip01 L Toe0",
+      "Position": [
+        -0.09508371687821582,
+        -0.06059790657621472,
+        -0.8257975743763013
+      ],
+      "Rotation": [
+        0.47428209250793474,
+        0.5244576054301888,
+        0.5244587922981606,
+        0.4742822914824901
+      ],
+      "Scale": [
+        1.0,
+        1.0000000000000002,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:RightUpLeg",
+      "Game": "bip01 R Thigh",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 R Thigh",
+      "Position": [
+        0.0867497555639957,
+        -1.171291215176017e-07,
+        -0.027273517471268466
+      ],
+      "Rotation": [
+        0.7175930943782122,
+        0.004339090212257646,
+        0.6964409540705992,
+        0.0033646233170927017
+      ],
+      "Scale": [
+        1.0000000000000004,
+        1.0000000000000002,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:RightLeg",
+      "Game": "bip01 R Calf",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 R Thigh/bip01 R Calfxx/HS_Calf R00/bip01 R Calf",
+      "Position": [
+        0.07608929125123692,
+        -0.005771081458409288,
+        -0.38367742613533
+      ],
+      "Rotation": [
+        -0.7161929652436811,
+        0.04501344626703341,
+        -0.6950240323319343,
+        0.04453112026084831
+      ],
+      "Scale": [
+        1.0000000000000002,
+        1.0000000000000002,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:RightFoot",
+      "Game": "bip01 R Foot",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 R Thigh/bip01 R Calfxx/bip01 R Foot",
+      "Position": [
+        0.0653904584472306,
+        0.03955398765300273,
+        -0.739290426800121
+      ],
+      "Rotation": [
+        0.7071063843026564,
+        -1.2823644963688707e-06,
+        0.7071071780687541,
+        6.502853710513977e-07
+      ],
+      "Scale": [
+        1.0000000000000004,
+        1.0000000000000002,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:RightToeBase",
+      "Game": "bip01 R Toe0",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 R Thigh/bip01 R Calfxx/bip01 R Foot/bip01 R Toe0",
+      "Position": [
+        0.0950858395985163,
+        -0.06047155081185599,
+        -0.8257972891916358
+      ],
+      "Rotation": [
+        0.5244588314072829,
+        0.47428081017111445,
+        0.474282133695639,
+        0.5244588686631687
+      ],
+      "Scale": [
+        1.0,
+        1.0000000000000004,
+        1.0000000000000002
+      ]
+    }
+  ],
+  "Fingers": [
+    {
+      "Model": "mixamorig:LeftHandThumb1",
+      "Game": "bip01 L Finger0",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 L Clavicle/bip01 L UpperArm/bip01 L Forearm/bip01 L Hand/bip01 L Finger0",
+      "Position": [
+        -0.5028970952591164,
+        -0.03977648411963908,
+        0.33202596534238926
+      ],
+      "Rotation": [
+        -0.187622007094546,
+        -0.21944568505686612,
+        0.3535608842494003,
+        0.8897394421360213
+      ],
+      "Scale": [
+        1.0000000000000002,
+        1.0000000000000002,
+        1.0000009536743164
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftHandThumb2",
+      "Game": "bip01 L Finger01",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 L Clavicle/bip01 L UpperArm/bip01 L Forearm/bip01 L Hand/bip01 L Finger0/bip01 L Finger01",
+      "Position": [
+        -0.5182820152630345,
+        -0.05652229395174096,
+        0.3259577376106388
+      ],
+      "Rotation": [
+        -0.19916858580324773,
+        -0.20902222363015632,
+        0.400967288412001,
+        0.869406014518744
+      ],
+      "Scale": [
+        1.0000000000000002,
+        1.0000000000000002,
+        1.0000009536743164
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftHandThumb3",
+      "Game": "bip01 L Finger02",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 L Clavicle/bip01 L UpperArm/bip01 L Forearm/bip01 L Hand/bip01 L Finger0/bip01 L Finger01/bip01 L Finger02",
+      "Position": [
+        -0.5277996309012281,
+        -0.0690896389192302,
+        0.3226771966650631
+      ],
+      "Rotation": [
+        -0.2109061763404307,
+        -0.19717254636280035,
+        0.45050166001394026,
+        0.844801648949002
+      ],
+      "Scale": [
+        1.0000000000000002,
+        1.0000000000000002,
+        1.0000009536743162
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftHandIndex1",
+      "Game": "bip01 L Finger1",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 L Clavicle/bip01 L UpperArm/bip01 L Forearm/bip01 L Hand/bip01 L Finger1",
+      "Position": [
+        -0.5348832134597846,
+        -0.037804866283929234,
+        0.33820048014980075
+      ],
+      "Rotation": [
+        -0.6673184368955296,
+        -0.1315490238043574,
+        0.11294656905557147,
+        0.7243093473468383
+      ],
+      "Scale": [
+        1.0000000000000002,
+        1.0000009536743164,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftHandIndex2",
+      "Game": "bip01 L Finger11",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 L Clavicle/bip01 L UpperArm/bip01 L Forearm/bip01 L Hand/bip01 L Finger1/bip01 L Finger11",
+      "Position": [
+        -0.56342601092564,
+        -0.04810551831759288,
+        0.3369911087125343
+      ],
+      "Rotation": [
+        -0.667172620677644,
+        -0.13228657031187174,
+        0.1121458978703869,
+        0.7244337479190843
+      ],
+      "Scale": [
+        1.000000000004661,
+        1.0000009536696557,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftHandIndex3",
+      "Game": "bip01 L Finger12",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 L Clavicle/bip01 L UpperArm/bip01 L Forearm/bip01 L Hand/bip01 L Finger1/bip01 L Finger11/bip01 L Finger12",
+      "Position": [
+        -0.5812068633160851,
+        -0.054519036320543904,
+        0.3361961689261909
+      ],
+      "Rotation": [
+        -0.6671726237402731,
+        -0.13228656872792455,
+        0.11214589802792194,
+        0.7244337453633855
+      ],
+      "Scale": [
+        1.000000000004661,
+        1.0000009536696557,
+        1.0000000000000004
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftHandMiddle1",
+      "Game": "bip01 L Finger2",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 L Clavicle/bip01 L UpperArm/bip01 L Forearm/bip01 L Hand/bip01 L Finger2",
+      "Position": [
+        -0.5380666085742347,
+        -0.024848168627460674,
+        0.3396424740552478
+      ],
+      "Rotation": [
+        -0.705694685906843,
+        -0.0429226401410564,
+        0.022351770630189515,
+        0.7068614118735433
+      ],
+      "Scale": [
+        1.0000000000000004,
+        0.9999999999999999,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftHandMiddle2",
+      "Game": "bip01 L Finger21",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 L Clavicle/bip01 L UpperArm/bip01 L Forearm/bip01 L Hand/bip01 L Finger2/bip01 L Finger21",
+      "Position": [
+        -0.5688700601635144,
+        -0.02770098355421192,
+        0.33874087159808064
+      ],
+      "Rotation": [
+        -0.7057373946727931,
+        -0.042214596394412274,
+        0.023060947456582714,
+        0.7068386310284123
+      ],
+      "Scale": [
+        1.0000000000000002,
+        0.9999999999999998,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftHandMiddle3",
+      "Game": "bip01 L Finger22",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 L Clavicle/bip01 L UpperArm/bip01 L Forearm/bip01 L Hand/bip01 L Finger2/bip01 L Finger21/bip01 L Finger22",
+      "Position": [
+        -0.5890428044336214,
+        -0.02956926555510883,
+        0.3381910837465893
+      ],
+      "Rotation": [
+        -0.7057373945337094,
+        -0.04221459868039179,
+        0.02306095106113566,
+        0.7068386309131532
+      ],
+      "Scale": [
+        1.0000000000000002,
+        0.9999999999999998,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftHandRing1",
+      "Game": "bip01 L Finger3",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 L Clavicle/bip01 L UpperArm/bip01 L Forearm/bip01 L Hand/bip01 L Finger3",
+      "Position": [
+        -0.5389104369518294,
+        -0.011623239000979935,
+        0.3376905130569356
+      ],
+      "Rotation": [
+        -0.7372466935415508,
+        -0.0043149948811113115,
+        -0.026446654647011094,
+        0.6750920441978324
+      ],
+      "Scale": [
+        1.0000000000000004,
+        1.0000009536743164,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftHandRing2",
+      "Game": "bip01 L Finger31",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 L Clavicle/bip01 L UpperArm/bip01 L Forearm/bip01 L Hand/bip01 L Finger3/bip01 L Finger31",
+      "Position": [
+        -0.5641330281695287,
+        -0.010882006970562231,
+        0.33655837397129995
+      ],
+      "Rotation": [
+        -0.7372429841480361,
+        -0.004908399209313852,
+        -0.026990023041362915,
+        0.675070536016739
+      ],
+      "Scale": [
+        1.0000000000024718,
+        1.000000953671845,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftHandRing3",
+      "Game": "bip01 L Finger32",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 L Clavicle/bip01 L UpperArm/bip01 L Forearm/bip01 L Hand/bip01 L Finger3/bip01 L Finger31/bip01 L Finger32",
+      "Position": [
+        -0.5812239294982294,
+        -0.01038214760243286,
+        0.3357638360038644
+      ],
+      "Rotation": [
+        -0.737242986697716,
+        -0.004908401582230049,
+        -0.026990023115495733,
+        0.675070533212022
+      ],
+      "Scale": [
+        1.0000000000024718,
+        1.000000953671845,
+        1.0000000000000004
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftHandPinky1",
+      "Game": "bip01 L Finger4",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 L Clavicle/bip01 L UpperArm/bip01 L Forearm/bip01 L Hand/bip01 L Finger4",
+      "Position": [
+        -0.5370514667743846,
+        -0.00024193971089021653,
+        0.33436080206818103
+      ],
+      "Rotation": [
+        -0.7634382882771512,
+        0.03766950961621873,
+        -0.06116072140709942,
+        0.6418740952824703
+      ],
+      "Scale": [
+        1.0000000000000002,
+        0.9999999999999999,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftHandPinky2",
+      "Game": "bip01 L Finger41",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 L Clavicle/bip01 L UpperArm/bip01 L Forearm/bip01 L Hand/bip01 L Finger4/bip01 L Finger41",
+      "Position": [
+        -0.5534784264396321,
+        0.002015949526520015,
+        0.3336133986441837
+      ],
+      "Rotation": [
+        -0.7634382885904332,
+        0.037669506328363744,
+        -0.06116071749655922,
+        0.641874095475424
+      ],
+      "Scale": [
+        1.0000000000000004,
+        0.9999999999999999,
+        1.0000000000000002
+      ]
+    },
+    {
+      "Model": "mixamorig:LeftHandPinky3",
+      "Game": "bip01 L Finger42",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 L Clavicle/bip01 L UpperArm/bip01 L Forearm/bip01 L Hand/bip01 L Finger4/bip01 L Finger41/bip01 L Finger42",
+      "Position": [
+        -0.566049042451135,
+        0.0037437815653386004,
+        0.3330415996052742
+      ],
+      "Rotation": [
+        -0.7634382889037151,
+        0.037669503040508645,
+        -0.061160713586018996,
+        0.6418740956683776
+      ],
+      "Scale": [
+        1.0000000000000004,
+        0.9999999999999999,
+        1.0000000000000004
+      ]
+    },
+    {
+      "Model": "mixamorig:RightHandThumb1",
+      "Game": "bip01 R Finger0",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 R Clavicle/bip01 R UpperArm/bip01 R Forearm/bip01 R Hand/bip01 R Finger0",
+      "Position": [
+        0.5028962011201696,
+        -0.03977512784434015,
+        0.33202733585881583
+      ],
+      "Rotation": [
+        -0.35355985930090034,
+        -0.8897402199287747,
+        0.18762186719651858,
+        0.219444302459451
+      ],
+      "Scale": [
+        1.0000000000000004,
+        1.0000000000000002,
+        1.0000009536743169
+      ]
+    },
+    {
+      "Model": "mixamorig:RightHandThumb2",
+      "Game": "bip01 R Finger01",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 R Clavicle/bip01 R UpperArm/bip01 R Forearm/bip01 R Hand/bip01 R Finger0/bip01 R Finger01",
+      "Position": [
+        0.5182810622830304,
+        -0.05652085109387049,
+        0.3259591679248155
+      ],
+      "Rotation": [
+        -0.4009662906709666,
+        -0.869406853841975,
+        0.19916836775668126,
+        0.20902085427847655
+      ],
+      "Scale": [
+        1.0000000000000004,
+        1.0000000000000002,
+        1.0000009536743166
+      ]
+    },
+    {
+      "Model": "mixamorig:RightHandThumb3",
+      "Game": "bip01 R Finger02",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 R Clavicle/bip01 R UpperArm/bip01 R Forearm/bip01 R Hand/bip01 R Finger0/bip01 R Finger01/bip01 R Finger02",
+      "Position": [
+        0.5277987879214524,
+        -0.06908819553454536,
+        0.3226786606755211
+      ],
+      "Rotation": [
+        -0.45050078030357077,
+        -0.8448025107783221,
+        0.2109058691268062,
+        0.19717119235928987
+      ],
+      "Scale": [
+        1.0000000000000004,
+        1.0000000000000002,
+        1.0000009536743169
+      ]
+    },
+    {
+      "Model": "mixamorig:RightHandIndex1",
+      "Game": "bip01 R Finger1",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 R Clavicle/bip01 R UpperArm/bip01 R Forearm/bip01 R Hand/bip01 R Finger1",
+      "Position": [
+        0.5348821813233927,
+        -0.03780410329519039,
+        0.33820212235920677
+      ],
+      "Rotation": [
+        -0.1129464156251064,
+        -0.7243096693580505,
+        0.6673184755908039,
+        0.13154718623763054
+      ],
+      "Scale": [
+        1.0000000000000004,
+        1.0000000000000002,
+        1.0000000000000004
+      ]
+    },
+    {
+      "Model": "mixamorig:RightHandIndex2",
+      "Game": "bip01 R Finger11",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 R Clavicle/bip01 R UpperArm/bip01 R Forearm/bip01 R Hand/bip01 R Finger1/bip01 R Finger11",
+      "Position": [
+        0.5634250470221258,
+        -0.04810468988587085,
+        0.33699282167777267
+      ],
+      "Rotation": [
+        -0.11214574449652921,
+        -0.724434064512508,
+        0.6671726665664975,
+        0.13228473514262795
+      ],
+      "Scale": [
+        1.0000000000000004,
+        1.0000000000000002,
+        1.0000000000000004
+      ]
+    },
+    {
+      "Model": "mixamorig:RightHandIndex3",
+      "Game": "bip01 R Finger12",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 R Clavicle/bip01 R UpperArm/bip01 R Forearm/bip01 R Hand/bip01 R Finger1/bip01 R Finger11/bip01 R Finger12",
+      "Position": [
+        0.5812059612881042,
+        -0.054518147867188935,
+        0.3361978507424613
+      ],
+      "Rotation": [
+        -0.1121457549041914,
+        -0.7244340624489122,
+        0.667172664817063,
+        0.132284746443548
+      ],
+      "Scale": [
+        1.0000000000000004,
+        1.0000000000000002,
+        1.0000000000000004
+      ]
+    },
+    {
+      "Model": "mixamorig:RightHandMiddle1",
+      "Game": "bip01 R Finger2",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 R Clavicle/bip01 R UpperArm/bip01 R Forearm/bip01 R Hand/bip01 R Finger2",
+      "Position": [
+        0.5380655252709998,
+        -0.02484696897786177,
+        0.3396441648084886
+      ],
+      "Rotation": [
+        -0.022351666097074216,
+        -0.706861497947819,
+        0.7056947181234877,
+        0.04292074736373575
+      ],
+      "Scale": [
+        1.0000000000000004,
+        1.0000000000000004,
+        1.0000000000000007
+      ]
+    },
+    {
+      "Model": "mixamorig:RightHandMiddle2",
+      "Game": "bip01 R Finger21",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 R Clavicle/bip01 R UpperArm/bip01 R Forearm/bip01 R Hand/bip01 R Finger2/bip01 R Finger21",
+      "Position": [
+        0.5688689867668016,
+        -0.027699701606749255,
+        0.33874264041342544
+      ],
+      "Rotation": [
+        -0.023060846066483013,
+        -0.7068387167083023,
+        0.7057374252646526,
+        0.04221270569007998
+      ],
+      "Scale": [
+        1.0000000000000004,
+        1.0000000000000002,
+        1.0000000000000007
+      ]
+    },
+    {
+      "Model": "mixamorig:RightHandMiddle3",
+      "Game": "bip01 R Finger22",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 R Clavicle/bip01 R UpperArm/bip01 R Forearm/bip01 R Hand/bip01 R Finger2/bip01 R Finger21/bip01 R Finger22",
+      "Position": [
+        0.5890416979526999,
+        -0.029567920663458723,
+        0.3381928666417287
+      ],
+      "Rotation": [
+        -0.023060846328629446,
+        -0.7068387167132355,
+        0.7057374252355549,
+        0.04221270595073381
+      ],
+      "Scale": [
+        1.0000000000000004,
+        1.0000000000000002,
+        1.0000000000000007
+      ]
+    },
+    {
+      "Model": "mixamorig:RightHandRing1",
+      "Game": "bip01 R Finger3",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 R Clavicle/bip01 R UpperArm/bip01 R Forearm/bip01 R Hand/bip01 R Finger3",
+      "Position": [
+        0.5389093748557431,
+        -0.011621868951914598,
+        0.3376922439561506
+      ],
+      "Rotation": [
+        0.026446668601816044,
+        -0.6750920151436928,
+        0.7372467307404054,
+        0.004313098848599754
+      ],
+      "Scale": [
+        1.0000000000000004,
+        1.0000000000000004,
+        1.0000000000000007
+      ]
+    },
+    {
+      "Model": "mixamorig:RightHandRing2",
+      "Game": "bip01 R Finger31",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 R Clavicle/bip01 R UpperArm/bip01 R Forearm/bip01 R Hand/bip01 R Finger3/bip01 R Finger31",
+      "Position": [
+        0.5641320448842871,
+        -0.010880565008300215,
+        0.33656020392602554
+      ],
+      "Rotation": [
+        0.026990039677534133,
+        -0.6750705041055303,
+        0.7372430253632548,
+        0.004906505696077553
+      ],
+      "Scale": [
+        1.0000000000000004,
+        1.0000000000000004,
+        1.0000000000000007
+      ]
+    },
+    {
+      "Model": "mixamorig:RightHandRing3",
+      "Game": "bip01 R Finger32",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 R Clavicle/bip01 R UpperArm/bip01 R Forearm/bip01 R Hand/bip01 R Finger3/bip01 R Finger31/bip01 R Finger32",
+      "Position": [
+        0.5812229059740432,
+        -0.010380655846443109,
+        0.3357656342682242
+      ],
+      "Rotation": [
+        0.026990038819270326,
+        -0.6750705040998184,
+        0.7372430253946752,
+        0.004906506481963112
+      ],
+      "Scale": [
+        1.0000000000000004,
+        1.0000000000000004,
+        1.0000000000000007
+      ]
+    },
+    {
+      "Model": "mixamorig:RightHandPinky1",
+      "Game": "bip01 R Finger4",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 R Clavicle/bip01 R UpperArm/bip01 R Forearm/bip01 R Hand/bip01 R Finger4",
+      "Position": [
+        0.5370503990722997,
+        -0.00023966769368762367,
+        0.3343623027566509
+      ],
+      "Rotation": [
+        -0.06116065997625417,
+        0.6418739496818069,
+        -0.7634383220208835,
+        0.0376714064123474
+      ],
+      "Scale": [
+        1.0000000000000002,
+        1.0000000000000004,
+        1.0000000000000007
+      ]
+    },
+    {
+      "Model": "mixamorig:RightHandPinky2",
+      "Game": "bip01 R Finger41",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 R Clavicle/bip01 R UpperArm/bip01 R Forearm/bip01 R Hand/bip01 R Finger4/bip01 R Finger41",
+      "Position": [
+        0.5534773943067822,
+        0.0020182640711306783,
+        0.3336149409017237
+      ],
+      "Rotation": [
+        -0.061160655102124734,
+        0.6418739556242262,
+        -0.763438317651512,
+        0.03767140162267536
+      ],
+      "Scale": [
+        1.0000000000000002,
+        1.0000000000000004,
+        1.0000000000000007
+      ]
+    },
+    {
+      "Model": "mixamorig:RightHandPinky3",
+      "Game": "bip01 R Finger42",
+      "Path": "bip01/bip01 Pelvisxx/bip01 Spine/bip01 Spine1/bip01 Spine2xx/bip01 Neck/bip01 R Clavicle/bip01 R UpperArm/bip01 R Forearm/bip01 R Hand/bip01 R Finger4/bip01 R Finger41/bip01 R Finger42",
+      "Position": [
+        0.5660480068844422,
+        0.00374613166025442,
+        0.3330431737981305
+      ],
+      "Rotation": [
+        -0.061160650227995335,
+        0.6418739615666456,
+        -0.7634383132821404,
+        0.037671396833002996
+      ],
+      "Scale": [
+        1.0000000000000002,
+        1.0000000000000004,
+        1.0000000000000007
+      ]
+    }
+  ]
+}

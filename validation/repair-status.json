@@ -1,0 +1,15 @@
+{
+  "PreparedVersion": "14.4.1",
+  "CheckedAt": "2026-11-21T22:40:42.7223735+08:00",
+  "PreparedSha256": "9AF48B73612F7FE9D3D602F67C61FC90C1AF5EBBC84194A460EADCDAC30E8132",
+  "InstalledVersion": "14.4.0",
+  "RuntimeMode": "14.4.0 with temporary in-memory MergeVertices=true probe",
+  "Kafka": "PASS: clicked menu; 22 meshes, 21 expression targets, BIND OK 22/22",
+  "Hikari": "PASS: clicked menu; 18 meshes, 70 expression targets, BIND OK 22/22",
+  "Mutsuki": "PASS: clicked menu; 8 meshes, 80 expression targets, BIND OK 22/22",
+  "NativeSources": "42 channels, Paku=True for all three",
+  "PermanentDeployment": "PENDING: game is running; waiting for saved exit",
+  "FreshProcessValidation": "PENDING",
+  "ExpressionSemantics": "Not fully validated",
+  "SceneReload": "PENDING"
+}

@@ -1,0 +1,19 @@
+# Build artifacts
+source/bin/
+source/obj/
+source/tests/bin/
+source/tests/obj/
+**/__pycache__/
+*.pyc
+*.pdb
+*.user
+
+# Local deployment state & backups
+backups/
+last-deployment.json
+validation/*.log
+validation/deployment-*.json
+validation/installation*.json
+
+# Third-party character model assets (excluded from repository; supply locally under <GameRoot>/models/)
+models/

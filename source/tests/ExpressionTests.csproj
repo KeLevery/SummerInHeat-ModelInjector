@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <BaseOutputPath>bin\ExpressionTests\</BaseOutputPath>
+    <GameRoot Condition="'$(GameRoot)' == ''">$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)\..\..\..'))</GameRoot>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="ExpressionTests.cs" />
+    <Compile Include="../ExpressionMapping.cs" Link="ExpressionMapping.cs" />
+    <Reference Include="Newtonsoft.Json"><HintPath>$(GameRoot)\SummerInHeat_Data\Managed\Newtonsoft.Json.dll</HintPath></Reference>
+    <EmbeddedResource Include="../expression-profiles.json" LogicalName="ModelInjector.expression-profiles.json" />
+  </ItemGroup>
+</Project>

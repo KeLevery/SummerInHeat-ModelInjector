@@ -1,0 +1,51 @@
+{
+  "Name": "Mutsuki",
+  "AssetDirectory": "models/Imported",
+  "ModelFile": "Mutsuki-expressions.glb",
+  "ExpectedMeshCount": 8,
+  "BoneAliases": {
+    "mixamorig:Hips": "lowerpart",
+    "mixamorig:Spine": "pelvis",
+    "mixamorig:Spine1": "spine_01",
+    "mixamorig:Spine2": "spine_02",
+    "mixamorig:Neck": "neck_01",
+    "mixamorig:Head": "head",
+    "mixamorig:LeftShoulder": "clavicle_L",
+    "mixamorig:LeftArm": "upperarm_L",
+    "mixamorig:LeftForeArm": "lowerarm_L",
+    "mixamorig:LeftHand": "hand_L",
+    "mixamorig:RightShoulder": "clavicle_R",
+    "mixamorig:RightArm": "upperarm_R",
+    "mixamorig:RightForeArm": "lowerarm_R",
+    "mixamorig:RightHand": "hand_R",
+    "mixamorig:LeftUpLeg": "thigh_L",
+    "mixamorig:LeftLeg": "calf_L",
+    "mixamorig:LeftFoot": "foot_L",
+    "mixamorig:LeftToeBase": "toe_L",
+    "mixamorig:RightUpLeg": "thigh_R",
+    "mixamorig:RightLeg": "calf_R",
+    "mixamorig:RightFoot": "foot_R",
+    "mixamorig:RightToeBase": "toe_R"
+  },
+  "VirtualBones": {},
+  "RestOnlyBones": [],
+  "HiddenMeshes": [],
+  "CoverageMeshes": [],
+  "SkirtChainRoots": [
+    "skirt01",
+    "skirt02_L",
+    "skirt02_R",
+    "skirt03_L",
+    "skirt03_R",
+    "skirt04_L",
+    "skirt04_R",
+    "skirt05_L",
+    "skirt05_R",
+    "skirt06_L",
+    "skirt06_R",
+    "skirt07"
+  ],
+  "Files": {
+    "Mutsuki-expressions.glb": "f41b897a9a5a90427a4dc6208e51c155ebe7e2a2d8fc697b094cc277149f6ef6"
+  }
+}

@@ -1,0 +1,5 @@
+14.4.1 Release build: 0 errors, 0 warnings
+Compiled loader compatibility: PASS (shipped List<T> requirement and MergeVertices=true / ImportBlendShapes=true)
+Deployment / rollback isolated checks rerun: PASS 29 assertions
+Runtime model menu with temporary fix: PASS Kafka 22, Hikari 18, Mutsuki 8 meshes; BIND OK 22/22 each
+Permanent 14.4.1 deployment and fresh process: PENDING game exit

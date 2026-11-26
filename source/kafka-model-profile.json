@@ -1,0 +1,198 @@
+{
+  "Name": "Kafka",
+  "AssetDirectory": "models/Kafka-source/Avatar_Female_Size03_Kafka_UI",
+  "ModelFile": "Avatar_Female_Size03_Kafka_UI.fbx",
+  "BoneAliases": {
+    "mixamorig:Hips": "Bip001 Pelvis",
+    "mixamorig:Spine": "Bip001 Spine",
+    "mixamorig:Spine1": "Bip001 Spine1",
+    "mixamorig:Spine2": "Bip001 Spine2",
+    "mixamorig:Neck": "Bip001 Neck",
+    "mixamorig:Head": "Bip001 Head",
+    "mixamorig:LeftShoulder": "Bip001 L Clavicle",
+    "mixamorig:LeftArm": "Bip001 L UpperArm",
+    "mixamorig:LeftForeArm": "Bip001 L Forearm",
+    "mixamorig:LeftHand": "Bip001 L Hand",
+    "mixamorig:RightShoulder": "Bip001 R Clavicle",
+    "mixamorig:RightArm": "Bip001 R UpperArm",
+    "mixamorig:RightForeArm": "Bip001 R Forearm",
+    "mixamorig:RightHand": "Bip001 R Hand",
+    "mixamorig:LeftUpLeg": "Bip001 L Thigh",
+    "mixamorig:LeftLeg": "Bip001 L Calf",
+    "mixamorig:LeftFoot": "Bip001 L Foot",
+    "mixamorig:LeftToeBase": "Bip001 L Toe0",
+    "mixamorig:RightUpLeg": "Bip001 R Thigh",
+    "mixamorig:RightLeg": "Bip001 R Calf",
+    "mixamorig:RightFoot": "Bip001 R Foot",
+    "mixamorig:RightToeBase": "Bip001 R Toe0"
+  },
+  "MeshMaterials": {
+    "Kafka_Body_1": [
+      "MAT_Kafka_Body_1_UI"
+    ],
+    "Kafka_Body_2": [
+      "MAT_Kafka_Body_2_UI"
+    ],
+    "Kafka_Body_3": [
+      "MAT_Kafka_Body_3_UI"
+    ],
+    "Kafka_Eyebrow": [
+      "MAT_Kafka_Eyebrows_UI"
+    ],
+    "Kafka_Face": [
+      "MAT_Kafka_Face_UI",
+      "MAT_Kafka_Eyebrows_UI",
+      "MAT_Kafka_Eye_UI"
+    ],
+    "Kafka_Gem": [
+      "MAT_Kafka_Gem_UI"
+    ],
+    "Kafka_Glass": [
+      "MAT_Kafka_Glass_UI",
+      "MAT_Kafka_Glass_T_UI"
+    ],
+    "Kafka_Hair": [
+      "MAT_Kafka_Hair_UI",
+      "MAT_Kafka_Hair_T_UI"
+    ],
+    "Kafka_HairShadow": [
+      "MAT_HairShadow_UI"
+    ],
+    "Kafka_Rope_1_FX": [
+      "MAT_Kafka_Body_2_UI"
+    ],
+    "Kafka_Rope_2_FX": [
+      "MAT_Kafka_Body_2_UI"
+    ],
+    "Kafka_Rope_3_FX": [
+      "MAT_Kafka_Body_2_UI"
+    ],
+    "Kafka_Rope_4_FX": [
+      "MAT_Kafka_Body_2_UI"
+    ],
+    "Kafka_Rope_5_FX": [
+      "MAT_Kafka_Body_2_UI"
+    ],
+    "Kafka_Rope_6_FX": [
+      "MAT_Kafka_Body_2_UI"
+    ],
+    "Kafka_Rope_7_FX": [
+      "MAT_Kafka_Body_2_UI"
+    ],
+    "Kafka_Rope_8_FX": [
+      "MAT_Kafka_Body_2_UI"
+    ],
+    "Kafka_Weapon_1": [
+      "MAT_Kafka_Weapon_UI"
+    ],
+    "Kafka_Weapon_2": [
+      "MAT_Kafka_Weapon_UI"
+    ],
+    "Kafka_Weapon_3": [
+      "MAT_Kafka_Weapon_UI"
+    ],
+    "Kafka_Weapon_4": [
+      "MAT_Kafka_Weapon_UI"
+    ],
+    "Kafka_Weapon_5": [
+      "MAT_Kafka_Weapon_UI"
+    ]
+  },
+  "RestOnlyBones": [
+    "mixamorig:LeftForeArm",
+    "mixamorig:RightForeArm",
+    "mixamorig:LeftUpLeg",
+    "mixamorig:LeftLeg",
+    "mixamorig:RightUpLeg",
+    "mixamorig:RightLeg"
+  ],
+  "HiddenMeshes": [
+    "Kafka_HairShadow",
+    "Kafka_Rope_1_FX",
+    "Kafka_Rope_2_FX",
+    "Kafka_Rope_3_FX",
+    "Kafka_Rope_4_FX",
+    "Kafka_Rope_5_FX",
+    "Kafka_Rope_6_FX",
+    "Kafka_Rope_7_FX",
+    "Kafka_Rope_8_FX",
+    "Kafka_Weapon_1",
+    "Kafka_Weapon_2",
+    "Kafka_Weapon_3",
+    "Kafka_Weapon_4",
+    "Kafka_Weapon_5"
+  ],
+  "CoverageMeshes": [
+    "Kafka_Body_1",
+    "Kafka_Body_3"
+  ],
+  "CoatMesh": "Kafka_Body_2",
+  "GlassMesh": "Kafka_Glass",
+  "SkirtChainRoots": [
+    "Ctr_L_CoatA_01",
+    "Ctr_L_CoatB_01",
+    "Ctr_L_CoatC_01",
+    "Ctr_R_CoatA_01",
+    "Ctr_R_CoatB_01",
+    "Ctr_R_CoatC_01"
+  ],
+  "RibbonChainRoots": [
+    "Ctr_TowelA_01",
+    "Ctr_TowelB_01",
+    "Ctr_L_SleeveE_01",
+    "Ctr_L_SleeveF_01",
+    "Ctr_R_SleeveE_01",
+    "Ctr_R_SleeveF_01"
+  ],
+  "CuffChainRoots": [
+    "Ctr_L_SleeveA_01",
+    "Ctr_L_SleeveB_01",
+    "Ctr_L_SleeveC_01",
+    "Ctr_L_SleeveD_01",
+    "Ctr_R_SleeveA_01",
+    "Ctr_R_SleeveB_01",
+    "Ctr_R_SleeveC_01",
+    "Ctr_R_SleeveD_01"
+  ],
+  "Files": {
+    "Avatar_Female_Size03_Kafka_UI.fbx": "f94623b32d5d433409395510cb1152e8daf4c33e3c5ef400e0abd605df03bcdf",
+    "Materials/MAT_HairShadow_UI.json": "bb6c0cd3643fe1f322d0fb4b46079d084bc8db6dee9e1b8f1a6cf96f19caac74",
+    "Materials/MAT_Kafka_Body_1_UI.json": "d8b2a56a6a15f17652f8ce14aa69e7291caa4d5c1fa19bbd6b2fcad4b2378d9d",
+    "Materials/MAT_Kafka_Body_2_UI.json": "1de1a890d527dd9210e0b148c2d2ceddc6cbf556c7cc075f748273ccf4235037",
+    "Materials/MAT_Kafka_Body_3_UI.json": "794a834ed254685ee17bbccd1d2985a792dbad4a5b8d41cb346fb941d100f6fe",
+    "Materials/MAT_Kafka_Eye_UI.json": "5e55f2ccfc6e3dbd2f4f195324eb08f46a8019ee117968dc5bed4fede47b1bfa",
+    "Materials/MAT_Kafka_Eyebrows_UI.json": "2a36ff1b74ddb15adc598fd0f7cdad007f6ecda553106c6384346d7d123d3043",
+    "Materials/MAT_Kafka_Face_UI.json": "b1ebb824ac9595dcb1085ec189d52d9ec0f70d5bae01956cd50c46250b2020c5",
+    "Materials/MAT_Kafka_Gem_UI.json": "c24e43c402f77f9e3aec064fc3602233ec692c81fccdb81d2d1794263cf93a3a",
+    "Materials/MAT_Kafka_Glass_T_UI.json": "54c324d39c80c7e6a72f1abb45d8dd598da61415b02b687af136ddd493ddb73a",
+    "Materials/MAT_Kafka_Glass_UI.json": "7b86f71414f00a360d38b6d51511f9a15cbc96c4caa0a732f980986e0abe374b",
+    "Materials/MAT_Kafka_Hair_T_UI.json": "e42a7faac48e426f7ec23ce728e234f734f55509a7ba8988d07b1094d823e369",
+    "Materials/MAT_Kafka_Hair_UI.json": "0d0aac2831582b92c02b082a6f7049851de74b453e516219a32f5f3d381a2b0a",
+    "Materials/MAT_Kafka_Weapon_UI.json": "3dd18ad5317ab328bdbc1cb623916a633df69c1a8da6edb40adb298921b0849e",
+    "Textures/Eff_MatCap_019.png": "063924f06e883d444aa16fc2606ffcf8fb08faca5b1f7fbb96dacce3bf16a361",
+    "Textures/Eff_MatCap_021.png": "b2297daf88d07943c2f0f0c2f972e4f3052ecd6824e34d8cdd15484ab5ce5008",
+    "Textures/Eff_MatCap_026.png": "3af566649fad324b690e2771560debd2cd6949e83cff5cd099b2f17796c0ac3d",
+    "Textures/Eff_MatCap_027.png": "c20b8fd9eacb7d32a34c2f3279158a7d74621200d6488521d86f2df10011d2e7",
+    "Textures/Eff_MatCap_101.png": "360ad87e4d5bf3e9a4212f4a189859f6c39e83b8605fa4ae1bd049ed5c4c47ab",
+    "Textures/Eff_MatCap_137.png": "6f30e8a026c781bf308d29564087d9f7263b2e7d4b74e2fc70bcf456371a6123",
+    "Textures/Eye_E.png": "42d760be5a10c4abb2701e671b6eadfee3535d2cee37cf027d28bfdc5f448b66",
+    "Textures/Female_Face_Lightmap_02.png": "62e29c87cc1d314cdad04b22180d1cc69b5d4e0c7976dbb6b3be62c83d8361c9",
+    "Textures/Kafka_Body_Map1_A.png": "ca025341ec61436ec24557b55e1fcb07b4348c7727dbfe27966d6fdf976cc259",
+    "Textures/Kafka_Body_Map1_D.png": "2ccacda1486a7bbff9d1317e05eb1ab5188d248248569e17b963d6bf04c494b9",
+    "Textures/Kafka_Body_Map1_M.png": "f9e2bdf6985aba0d09f82066bfc343684bd967c309f949e54072a21e46159578",
+    "Textures/Kafka_Body_Map1_N.png": "1d1aa158ee2ecbc0cff3588680b31cd87ff2ab075d09b1e537fe51cf8ac3f768",
+    "Textures/Kafka_Body_Map2_A.png": "c515d793a3d9dccd2b1f6f659debd93ba8bd5f3bd529959a65712fe218ee22fb",
+    "Textures/Kafka_Body_Map2_D.png": "546efdf785ac0ea1a6a5c612a001afaef5dd84b9248e70b47a5b13faf7f34688",
+    "Textures/Kafka_Body_Map2_M.png": "b19e2d83a4ff0153f5a4267ee85a8fc366a79576217fe6d78132e676305242f4",
+    "Textures/Kafka_Body_Map2_N.png": "d5451b43a2a06339843ed26b79f297c025e4a2cfb7a37734fabcce15f118428d",
+    "Textures/Kafka_Body_Map3_A.png": "ca10ce4767f00962f600eb6c96699379734fc26c29f7765c64c618761be2cbda",
+    "Textures/Kafka_Body_Map3_D.png": "c59f4260dc675c9ebfc7293cbf61cfdfb9afa949ce87fb4147b979a1bd527013",
+    "Textures/Kafka_Body_Map3_M.png": "e226f68f588eecd82384f24b8fa017586014b11bfd529b02e7879636d6b12fe6",
+    "Textures/Kafka_Body_Map3_N.png": "d6bd187bf520f3e18a8d67ea7ad4c0185ae897226724178d393a236c7395c4a3",
+    "Textures/Kafka_Face_D.png": "3eef28e42f6c12340c63733e369b817ae364a2d177d7cc77afbbca3d147e3ad9",
+    "Textures/Kafka_Weapon_A.png": "91dd4256159495cd6cef5f822f46af564b2640c3026163a888311115fbf73acb",
+    "Textures/Kafka_Weapon_D.png": "0340607f23ebee668ea95fc551dc58c792b602022c95e604630d19b4005d5d6e",
+    "Textures/Kafka_Weapon_M.png": "e5380c86cb46c8296d1b5a3cbf4d9936b73fd833435d877ea38029f2c9c59c43",
+    "Textures/Kafka_Weapon_N.png": "f33e44a4018240832c2704ea70a280099c4282659fdc7de759e39872b4d90127"
+  }
+}

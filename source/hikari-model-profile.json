@@ -1,0 +1,47 @@
+{
+  "Name": "Hikari",
+  "AssetDirectory": "models/Imported",
+  "ModelFile": "Hikari-expressions.glb",
+  "ExpectedMeshCount": 18,
+  "BoneAliases": {
+    "mixamorig:Hips": "hips",
+    "mixamorig:Spine": "spine",
+    "mixamorig:Spine1": "chest",
+    "mixamorig:Spine2": "ModelInjector.Virtual.Spine2",
+    "mixamorig:Neck": "neck",
+    "mixamorig:Head": "head 1",
+    "mixamorig:LeftShoulder": "shoulder.L",
+    "mixamorig:LeftArm": "upper_arm.L",
+    "mixamorig:LeftForeArm": "lower_arm.L",
+    "mixamorig:LeftHand": "hand.L",
+    "mixamorig:RightShoulder": "shoulder.R",
+    "mixamorig:RightArm": "upper_arm.R",
+    "mixamorig:RightForeArm": "lower_arm.R",
+    "mixamorig:RightHand": "hand.R",
+    "mixamorig:LeftUpLeg": "upper_leg.L",
+    "mixamorig:LeftLeg": "lower_leg.L",
+    "mixamorig:LeftFoot": "foot.L",
+    "mixamorig:LeftToeBase": "toes.L",
+    "mixamorig:RightUpLeg": "upper_leg.R",
+    "mixamorig:RightLeg": "lower_leg.R",
+    "mixamorig:RightFoot": "foot.R",
+    "mixamorig:RightToeBase": "toes.R"
+  },
+  "VirtualBones": {
+    "mixamorig:Spine2": [
+      "mixamorig:Spine1",
+      "mixamorig:Neck"
+    ]
+  },
+  "RestOnlyBones": [
+    "mixamorig:Spine2"
+  ],
+  "HiddenMeshes": [],
+  "CoverageMeshes": ["body.001", "YF", "bs", "st", "xz"],
+  "TopsAccessories": ["bz", "pb"],
+  "BottomAccessories": ["YF.005"],
+  "SkirtChainRoots": ["qz", "qz1", "qz2", "qz3", "qz4", "qz5", "qz6", "qz7", "qz8"],
+  "Files": {
+    "Hikari-expressions.glb": "d89e98cfc1fcfbfede7a8feff3d43244a5f99fb0775a4f880db18cefa2eb813b"
+  }
+}

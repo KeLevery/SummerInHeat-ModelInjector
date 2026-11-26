@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings><Nullable>disable</Nullable>
+    <GameRoot Condition="'$(GameRoot)' == ''">$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)\..\..\..'))</GameRoot>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="ExpressionTests.cs" />
+    <Compile Include="../RetargetMath.cs" Link="RetargetMath.cs" />
+    <Compile Include="../BodyFitMath.cs" Link="BodyFitMath.cs" />
+    <Compile Include="../RigDefinition.cs" Link="RigDefinition.cs" />
+    <Compile Include="../HandRig.cs" Link="HandRig.cs" />
+    <Compile Include="../SourceRigReference.cs" Link="SourceRigReference.cs" />
+    <Compile Include="../ModelProfile.cs" Link="ModelProfile.cs" />
+    <Reference Include="Newtonsoft.Json"><HintPath>$(GameRoot)\SummerInHeat_Data\Managed\Newtonsoft.Json.dll</HintPath></Reference>
+    <EmbeddedResource Include="../source-rig-reference.json" LogicalName="ModelInjector.source-rig-reference.json" />
+    <EmbeddedResource Include="../kafka-model-profile.json" LogicalName="ModelInjector.kafka-model-profile.json" />
+    <EmbeddedResource Include="../hikari-model-profile.json" LogicalName="ModelInjector.hikari-model-profile.json" />
+    <EmbeddedResource Include="../mutsuki-model-profile.json" LogicalName="ModelInjector.mutsuki-model-profile.json" />
+    <None Update="rig-fixture.json" CopyToOutputDirectory="PreserveNewest" />
+    <None Update="kafka-rig-fixture.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,82 @@
+14.4.12
+Build: PASS, 0 warnings, 0 errors
+Retarget/body-fit/IK/cloth/visibility checks: PASS 5804 assertions (added 27 ShouldPreserveNativeRenderer assertions verifying PC_penis*, Zng_*, BG* preservation while BD*/FC00*/OverrideEye*/UT*/SX* stay hidden)
+Expression checks: PASS 529 assertions (isolated build output)
+Deployment/rollback isolated checks: PASS 29 assertions
+Installation: PASS, package and installed DLL SHA256 match (FDC3B057864A3F5C100704169C700980438DE3822AA8589D0D7CC10B173048F7); 14.4.11 backed up at backups/20261125-223745-331
+In-game runtime log & visual verification (PC_penis* visible in vaginal/oral/hand/foot/anal/Zng scenes, native female eyes/body still hidden, F8 restore): PENDING
+
+14.4.11
+Build: PASS, 0 warnings, 0 errors
+Retarget/body-fit/IK/cloth/profile checks: PASS 5777 assertions (added TryAlignHipSocketLine unit checks for independent native bip01 Spine vs Pelvisxx rotation)
+Expression checks: PASS 529 assertions (isolated build output)
+Deployment/rollback isolated checks: PASS 29 assertions
+Installation: PASS, package and installed DLL SHA256 match (BA5E17C50B6435452C7D3956AA938405FAA0B402D997745BCDE0EC9D3C5690AC); 14.4.10 backed up at backups/20261125-221925-398
+In-game runtime log: PASS (Kafka 22:31:43 BIND OK 22/22, 2400 frames handL/R=0.0000 pelvis=0.0000 thighMid=0.0000 calfVsCalfxx=0.0271/0.0259 partnerCapsules=9; revealed CH_Prefub_A/CHbase/PC_penis* were being suppressed by visibility & OverrideEye filter)
+User visual check: REPORTED male genitalia not displaying (fixed in 14.4.12)
+
+14.4.10
+Build: PASS, 0 warnings, 0 errors
+Retarget/body-fit/IK/cloth/profile checks: PASS 5774 assertions (including upright BodyFrame torso calibration with <0.05 deg rest chest pitch bias, bounded spine-arc shoulder alignment, uniform HandScale fit, tighter arm/leg IK falloff, outward-safe ribbon gravity drape, partner thigh capsule avoidance, and Kafka skirt/ribbon/cuff profile validation)
+Expression checks: PASS 529 assertions (isolated build output)
+Expression assets: PASS 3009 assertions; GLBs unchanged
+Kafka FBX cloth root audit: PASS (6 skirt/coat roots, 6 hanging ribbon roots, 8 flared cuff roots; all 20 unique in FBX)
+Deployment/rollback isolated checks: PASS 29 assertions
+Installation: PASS, package and installed DLL SHA256 match (B24DB09392D760CEE4E4ADC89259C4D3A64169568E3A5DCF9BDB238CDFB8B397); 14.4.9 backed up at backups/20261125-215602-430
+In-game runtime log: PASS (Kafka 21:58:19 BIND OK 22/22, PARTNER RIGS active=1 [PC01_A], 1800 frames thighMid=0.0000 shMid=0.0129 head=0.0106 handL/R=0.0049/0.0052 footL/R=0.0052/0.0027)
+User visual check: REPORTED REMAINING BUG on lying H-pose (Kafka thighs/pelvis clipping into male partner left hand and chest/arm, persists even with BodyFit OFF; addressed & instrumented in 14.4.11)
+
+14.4.9
+Build: PASS, 0 warnings, 0 errors
+Retarget/body-fit/IK/skirt/profile checks: PASS 5753 assertions (including live BodyHeight 0.88x-1.12x scaling, ThighMid stature, bounded segment fit & helper projection across Hikari/Mutsuki/Kafka/Soldier, axis-independent head contact, flip-free limb poles, skirt capsule draping & GLB skirt chain roots)
+Expression checks: PASS 529 assertions (isolated build output)
+Expression assets: PASS 3009 assertions; GLBs unchanged
+Skirt/coat chain asset traversal: PASS (Hikari 9 chains / 36 bones, Mutsuki 12 chains / 60 bones, Kafka 6 chains / 32 bones)
+Deployment/rollback isolated checks: PASS 29 assertions
+Installation: PASS, package and installed DLL SHA256 match (A70AC2934947318CD2027AB09D8342250921FDF061EEE766D544A183683D01F7); 14.4.8 backed up at backups/20261125-212052-169
+In-game runtime log: PASS (Hikari 21:23:37 BIND OK 22/22, 600 frames hips=0.000000 skirtPushed=4; Kafka 21:23:58 BIND OK 22/22, 3000 frames hips=0.000000 armEndpointResidualMax=0.02993)
+User visual check: REPORTED BUG on Kafka kneeling H-pose (hands, cuffs/ribbons, and chest clipping into male partner thighs & misaligned; addressed in 14.4.10)
+
+14.4.8
+Build: PASS, 0 warnings, 0 errors
+Retarget/profile checks: PASS 5537 assertions, including actual Hikari GLB layer inventory and protected coverage
+Expression assets: PASS 3009 assertions; GLBs unchanged
+Installation: PASS, package and installed DLL SHA256 match; 14.4.7 backed up
+In-game clothing switch and visual check: PENDING
+
+14.4.7
+Build: PASS, 0 warnings, 0 errors
+Retarget/profile checks: PASS 5528 assertions, including finger rest pose, differing bone axes and 30 verified source paths
+Finger inventory: both native hands and all four model assets have five chains of three bones; Soldier has three unweighted distal joints
+Installation: PASS, package and installed DLL SHA256 match; 14.4.6 backed up
+Game startup: PASS, 14.4.7 loaded with Hikari selected and both native eye draw hooks installed
+Live finger pose: Hikari 30/30 bound, 30 moved; user confirmed normal fingers
+F8 restore: PENDING
+
+14.4.6
+Build: PASS, 0 warnings, 0 errors
+Eye render path: PASS, inspected shipped Assembly-CSharp.dll. Both forward/deferred paths clear the previous camera buffer and call the two filtered methods. Both methods draw rigid and skinned eyes without checking Renderer.enabled. The compiled Harmony prefix matches the OverrideEye argument.
+Retarget/profile checks: PASS 5493 assertions
+Expression checks: PASS 529 assertions (isolated build output)
+Expression assets: PASS 3009 assertions
+Deployment/rollback isolated checks: PASS 29 assertions
+Package DLL: PASS, manifest SHA256 matches
+Installation: PASS, package and installed DLL SHA256 match; exact 14.4.5 DLL backed up
+Game startup: PASS, 14.4.6 started with Hikari selected and installed both eye draw hooks
+Live Hikari: 18 meshes, BIND OK 22/22; confirmed filter suppressed native FC00 eye, white eye and both iris meshes
+Visual eye overlap and F8 restore: PENDING
+
+14.4.5
+Build: PASS, 0 warnings, 0 errors
+Retarget/profile checks: PASS 5493 assertions
+Expression assets: PASS 3009 assertions; source mesh/morph buffers preserved
+Installation: packaged and installed DLL hashes match; previous DLL backed up
+In-game evidence and user visual confirmation: see ../maintenance.md
+
+14.4.4
+Build: PASS, 0 warnings, 0 errors
+Retarget/profile checks: PASS 5493 assertions, including stature fit, head-contact IK, endpoint-correction falloff, GLB structure and profile hashes
+Expression checks: PASS 5391 assertions
+Expression assets: PASS 3009 assertions; source mesh/morph buffers preserved
+Deployment/rollback isolated checks: PASS 29 assertions
+Unity rendering and animation validation: PENDING; offline results do not claim runtime validation
